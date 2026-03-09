@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+body {
+    height: 100vh;
+    background: linear-gradient(292deg, #346c6e 0%, #017786 50%, #0d2d2e 100%);
+}
+
+/* Wrapper*/
+.login-wrapper {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* Login Box */
+.login-box {
+    background: rgb(0 30 30 / 90%);
+    padding: 40px 35px;
+    width: 350px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Header  */
+h2 {
+    color: #d6f0f2;
+    letter-spacing: 3px;
+    font-weight: 300;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Input Group */
+.input-group {
+    display: flex;
+    margin-bottom: 20px;
+    height: 45px;
+    background: #cecbcb;
+}
+
+/* Icon Section */
+.icon-box {
+    width: 50px;
+    background: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon-box i {
+    color: #484747;
+    font-size: 16px;
+}
+
+/* Input Field */
+.input-group input {
+    border: none;
+    outline: none;
+    padding: 0 12px;
+    font-size: 16px;
+    background: transparent;
+    width: 100%;
+}
+
+/* Options */
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 25px;
+    color: #c2c1c1;
+}
+
+input[type="checkbox" i] {
+    accent-color: #000000;
+}
+
+.options a {
+    color: #c2c1c1;
+    text-decoration: none;
+    font-style: italic;
+}
+
+.options a:hover {
+    text-decoration: underline;
+}
+
+/* Login Button */
+.btn-login {
+    width: 100%;
+    height: 45px;
+    background: #237d81;
+    border: none;
+    color: white;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-login:hover {
+    background: #28585c;
+}
+
+/* Register Button */
+.btn-register {
+    margin-top: 10px;
+    width: 280px;
+    height: 45px;
+    background: rgb(0 30 30 / 90%);
+    border: none;
+    color: #fff;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-register:hover {
+    background: rgba(0, 30, 30, 1);
+}
